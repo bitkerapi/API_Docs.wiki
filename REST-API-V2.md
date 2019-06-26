@@ -144,7 +144,7 @@ GET  /trades
 
 ****Example:****
 
-*****Request*****  [https://third.bitker.com/api/v2/trades?symbol=btc_usdt](https://third.bitker.com/api/v1/trades?symbol=btc_usdt)/depth?symbol=btc_usdt)
+*****Request*****  [https://third.bitker.com/api/v2/trades?symbol=btc_usdt](https://third.bitker.com/api/v1/trades?symbol=btc_usdt)
 
 *****Response*****  
 
