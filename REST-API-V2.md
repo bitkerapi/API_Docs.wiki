@@ -1,8 +1,14 @@
 
 ****General API Information****
 -------------------------------
+Version: 2.0.0 <br>
+Base URL: [https://third.bitker.com/api/v2](https://third.bitker.biz/api/v2)
 
-The base endpoint is: [https://third.bitker.com](https://third.bitker.biz/api/v1/depth)
+**Release Notes:**
+* Added timestamp property in Depth API.
+* Added id property for trade element in Trades API.
+
+For descriptions of the V1 API, see [V1 API Reference](https://github.com/bitkerapi/API_Docs/wiki/Rest-api).
 
 ****Public API Endpoints****
 ----------------------------
