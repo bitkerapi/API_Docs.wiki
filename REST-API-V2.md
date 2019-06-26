@@ -198,7 +198,7 @@ GET  /trades
 
 Retrieves the basic exchange metadata.
 
-GET  /api/v1/exchangeinfo
+GET  /exchangeinfo
 
 
 ****Example:****
